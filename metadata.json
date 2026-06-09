@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Excavator Kinematics Simulator",
+  "description": "Interactive civil engineering spreadsheet and dynamic visualizer for excavator working ranges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
